@@ -1,6 +1,6 @@
 # GTSML
 
-Multi-view semi-supervised image classification based on the Evidential Deep
+Multi-view semi-supervised classification based on the Evidential Deep
 Learning (EDL/ENN) framework, with a Graph Convolutional Network (GCN) backbone
 to exploit unlabeled data.
 
